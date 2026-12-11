@@ -8,10 +8,11 @@ const PoseSchema = new mongoose.Schema({
     breathControl: Number,
     mindfulness: Number,
     yogicComposure: Number,
+    sequence:Number,
     dressCode: Number,
     overallPerformance: Number,
-    poseTotal:Number,
-    drop:{type:Boolean, default:false}
+    poseTotal: Number,
+    drop: { type: Boolean, default: false }
 })
 const ScoreSchema = new mongoose.Schema({
     judgeId: String,
