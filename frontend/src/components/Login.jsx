@@ -29,7 +29,7 @@ const Login = () => {
       const data = await res.json()
       if (data.status === 'success') {
         setTimeout(() => {
-          navigate(`/judge/${data.judgeId}`)
+          navigate('/judge', {replace:true})
         }, 300);
       } else {
         toast.error(data.message)

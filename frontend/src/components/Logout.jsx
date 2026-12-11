@@ -8,7 +8,7 @@ const Logout = () => {
 
   const handleLogout = async () => {
     try {
-      await fetch(`${URL}/logout`, {
+      await fetch(`${URL}/judge/logout`, {
         method: "POST",
         credentials: "include"
       });
